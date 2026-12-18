@@ -1,3 +1,9 @@
+Kali Docの方が詳しかったのでアーカイブ
+cp焼付けなのでBIOSでは動かない
+
+https://www.kali.org/docs/usb/usb-persistence-encryption/
+https://www.kali.org/docs/usb/usb-standalone-encrypted/
+
 2024年9月15日(日) 02:59:22
 # Kali Live with Encryption Storage
 ## はじめに - Live環境の有用性
