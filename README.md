@@ -3,7 +3,8 @@ cp焼付けなのでBIOSでは動かない
 - https://www.kali.org/docs/usb/usb-persistence-encryption/
 - https://www.kali.org/docs/usb/usb-standalone-encrypted/
 
-2024年9月15日(日) 02:59:22
+初版 2024年9月15日(日) 02:59:22
+
 # Kali Live with Encryption Storage
 ## はじめに - Live環境の有用性
 Kali Live USB/DVDは、プライバシーやセキュリティを重視する上で非常に有効な方法です。RAMメモリ上にOSを展開し動作する事で、シャットダウン後すべてのデータは消去されます。開いたWebサイトやOSの操作履歴といった痕跡を一切残しません。またこのような特性上、しばし公共のPCや信頼できないコンピュータの操作以外にもアクセス権を持たないコンピュータの操縦を可能とする他、OSINTや即応的な攻撃にも転用できる事を踏まえてもOPSECやOffensiv Securityの観点から見て望ましいと言えます。
